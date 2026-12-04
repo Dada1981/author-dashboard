@@ -16,7 +16,7 @@ Für den produktiven Betrieb ein starkes Passwort in `.env` setzen und den Port 
 
 ## Enthalten
 
-- mehrere Romane/Projekte und mehrere Autorennamen
+- mehrere Bücher und mehrere Autorennamen; Einreichungen gehören jeweils zu einem Buch
 - Unterscheidung Verlag / Agentur
 - Status Entwurf, Abgesendet, Rückmeldung erhalten, Abgelehnt
 - Absendungs- und Rückmeldedatum, Notizen
